@@ -10,7 +10,7 @@ public class DriverManager {
     public static WebDriver getDriver() {
         if (driver == null) {
             System.setProperty("webdriver.gecko.driver",
-                    "G://Jetbrains IntelliJ IDEA Ultimate 2024.2.4 (x64-arm64) Repack by Sitego/Drivers/geckodriver-v0.36.0-win64G://geckodriver.exe");
+                    "G:\\Jetbrains IntelliJ IDEA Ultimate 2024.2.4 (x64-arm64) Repack by Sitego\\Drivers\\geckodriver.exe");
 
             driver = new FirefoxDriver();
             driver.manage().window().maximize();
